@@ -13,6 +13,7 @@ jobs:
         with:
           gradle-version: '8.9'
       - run: unzip -o eyeclips-project.zip -d project
+      - run: cp load.jpg project/app/src/main/assets/load.jpg
       - run: gradle -p project assembleDebug
       - uses: actions/upload-artifact@v4
         with:
